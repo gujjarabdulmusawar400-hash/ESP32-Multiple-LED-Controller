@@ -56,6 +56,9 @@ Each LED remains ON for 200 milliseconds before the controller moves to the next
 
 ![ESP32 Multiple LED Controller Simulation](simulation%203.PNG)
 
+## Wokwi Simulation
+[Open Project in Wokwi]([https://wokwi.com/](https://wokwi.com/projects/482871227750833153)
+
 ## Programming Concepts Learned
 - Variable declaration using `int`.
 - `setup()` and `loop()` functions.
